@@ -1,1 +1,0 @@
-{"name":"ipl-auction-arena","version":"3.0.0","description":"Multiplayer IPL auction game","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"ws":"^8.18.0"},"engines":{"node":">=18"}}
